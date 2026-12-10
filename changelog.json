@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.1.2",
+    "date": "2026-12-10",
+    "changes": [
+      "In-app updates: check for and install new versions from the release repository",
+      "Update bundles are verified by signature before installing"
+    ]
+  },
+  {
     "version": "0.1.1",
     "date": "2026-12-09",
     "changes": ["Start with the system", "One app instance at a time"]
