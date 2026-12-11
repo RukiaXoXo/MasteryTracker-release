@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.1.4",
+    "date": "2026-12-11",
+    "changes": [
+      "New \"Reset settings\" action in Settings: restores the app defaults and removes the saved Riot API key, keeping HUD themes and saved champions",
+      "Available updates are highlighted in green in the Updates section"
+    ]
+  },
+  {
     "version": "0.1.3",
     "date": "2026-12-11",
     "changes": [
