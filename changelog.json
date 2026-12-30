@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.5",
+    "date": "2026-12-30",
+    "changes": [
+      "New first-run introduction: choose the language, accept the license, pick a theme, set background mode and autostart, the HUD address for OBS and connect the Riot account — the window stays small and cannot be resized while it is open",
+      "Automatic champion detection: the HUD follows the champion and skin picked in champion select and the champion being played in game (Live Client Data), and keeps the last champion while the game is still running",
+      "The HUD shows 0 pts instead of \"No mastery\" for champions without mastery points",
+      "The window and page are painted in the theme background, so reloading or resizing no longer flashes white"
+    ]
+  },
+  {
     "version": "0.1.4",
     "date": "2026-12-11",
     "changes": [
